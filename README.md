@@ -109,6 +109,9 @@ The frontend runs on `http://localhost:5173` (Vite) or `http://localhost:3000` (
 
 ---
 
+![Uploading Screenshot 2026-03-30 at 10.45.43 AM.png…]()
+
+
 ## ✨ Features
 
 ### Editor
